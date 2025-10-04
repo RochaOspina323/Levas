@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Eje de Levas Automatizado - Colegio República de Colombia</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-cogs"></i>
+                <span>Sistema de Levas</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#proyecto" class="nav-link">Proyecto</a></li>
+                <li><a href="#simulacion" class="nav-link">Simulación</a></li>
+                <li><a href="#mecanismos" class="nav-link">Mecanismos</a></li>
+                <li><a href="#equipo" class="nav-link">Equipo</a></li>
+                <li><a href="#resultados" class="nav-link">Resultados</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Sistema de Eje de Levas Automatizado</h1>
+                <p class="hero-subtitle">Banda de Tres Muñecos con Mecanismos Avanzados</p>
+                <p class="hero-description">
+                    Proyecto innovador que integra conceptos fundamentales de ingeniería mecánica, 
+                    automatización y diseño de sistemas, desarrollado por estudiantes del 
+                    Colegio República de Colombia.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('simulacion')">
+                        <i class="fas fa-play"></i> Ver Simulación
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('proyecto')">
+                        <i class="fas fa-info-circle"></i> Conocer Más
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="mechanical-system">
+                    <div class="main-shaft rotating">
+                        <div class="cam cam-1"></div>
+                        <div class="cam cam-2"></div>
+                        <div class="cam cam-3"></div>
+                    </div>
+                    <div class="puppet puppet-1">
+                        <div class="puppet-body"></div>
+                        <div class="puppet-arm arm-oscillating"></div>
+                    </div>
+                    <div class="puppet puppet-2">
+                        <div class="puppet-body"></div>
+                        <div class="puppet-arm arm-linear"></div>
+                    </div>
+                    <div class="puppet puppet-3">
+                        <div class="puppet-body"></div>
+                        <div class="puppet-arm arm-lever"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Project Overview -->
+    <section id="proyecto" class="project-overview">
+        <div class="container">
+            <div class="section-header">
+                <h2>Resumen del Proyecto</h2>
+                <p>Un sistema mecánico automatizado que demuestra la aplicación práctica de principios físicos</p>
+            </div>
+            
+            <div class="project-stats">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">Mecanismos Diferentes</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">Estudiantes</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-calendar"></i>
+                    </div>
+                    <div class="stat-number">2025</div>
+                    <div class="stat-label">Año de Desarrollo</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Objetivos Cumplidos</div>
+                </div>
+            </div>
+
+            <div class="project-details">
+                <div class="detail-card">
+                    <h3><i class="fas fa-target"></i> Objetivo General</h3>
+                    <p>Diseñar, construir y documentar un sistema de eje de levas automatizado que controle el movimiento de tres muñecos mediante diferentes mecanismos de transmisión de movimiento.</p>
+                </div>
+                <div class="detail-card">
+                    <h3><i class="fas fa-lightbulb"></i> Innovación</h3>
+                    <p>Integración de tres tipos diferentes de mecanismos: palanca de primer grado, sistema piñón-cremallera y palanca de segundo grado en un solo sistema automatizado.</p>
+                </div>
+                <div class="detail-card">
+                    <h3><i class="fas fa-award"></i> Impacto Educativo</h3>
+                    <p>Demostración práctica de conceptos teóricos de física y mecánica, fomentando el interés en carreras STEM y el desarrollo de competencias técnicas.</p>
+                </div>
+            </div>
+        </div>
+    </section>    
+<!-- Interactive Simulation -->
+    <section id="simulacion" class="simulation-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Simulación Interactiva</h2>
+                <p>Explora el funcionamiento del sistema de levas en tiempo real</p>
+            </div>
+            
+            <div class="simulation-container">
+                <div class="simulation-controls">
+                    <button id="startBtn" class="control-btn active">
+                        <i class="fas fa-play"></i> Iniciar
+                    </button>
+                    <button id="stopBtn" class="control-btn">
+                        <i class="fas fa-stop"></i> Detener
+                    </button>
+                    <div class="speed-control">
+                        <label>Velocidad:</label>
+                        <input type="range" id="speedSlider" min="0.5" max="3" step="0.1" value="1">
+                        <span id="speedValue">1x</span>
+                    </div>
+                </div>
+                
+                <div class="simulation-canvas">
+                    <canvas id="mechanismCanvas" width="800" height="500"></canvas>
+                    <div class="mechanism-labels">
+                        <div class="label label-1">Palanca 1er Grado</div>
+                        <div class="label label-2">Piñón-Cremallera</div>
+                        <div class="label label-3">Palanca 2do Grado</div>
+                    </div>
+                </div>
+                
+                <div class="simulation-info">
+                    <div class="info-panel">
+                        <h4>Estado del Sistema</h4>
+                        <div class="status-indicators">
+                            <div class="indicator">
+                                <span class="indicator-light active"></span>
+                                <span>Motor: <span id="motorStatus">Funcionando</span></span>
+                            </div>
+                            <div class="indicator">
+                                <span class="indicator-light active"></span>
+                                <span>RPM: <span id="rpmValue">60</span></span>
+                            </div>
+                            <div class="indicator">
+                                <span class="indicator-light active"></span>
+                                <span>Ciclos: <span id="cycleCount">0</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mechanisms Detail -->
+    <section id="mecanismos" class="mechanisms-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Mecanismos Implementados</h2>
+                <p>Análisis detallado de cada sistema de transmisión de movimiento</p>
+            </div>
+            
+            <div class="mechanisms-grid">
+                <!-- Mechanism 1 -->
+                <div class="mechanism-card" data-mechanism="1">
+                    <div class="mechanism-visual">
+                        <div class="lever-system">
+                            <div class="fulcrum"></div>
+                            <div class="lever-arm oscillating-lever"></div>
+                            <div class="force-point"></div>
+                            <div class="resistance-point"></div>
+                        </div>
+                    </div>
+                    <div class="mechanism-info">
+                        <h3>Palanca de Primer Grado</h3>
+                        <p>El fulcro se encuentra entre la fuerza aplicada y la resistencia, proporcionando un movimiento oscilatorio suave y controlado.</p>
+                        <div class="mechanism-specs">
+                            <div class="spec">
+                                <strong>Ventaja Mecánica:</strong> Variable según distancias
+                            </div>
+                            <div class="spec">
+                                <strong>Movimiento:</strong> Oscilatorio angular
+                            </div>
+                            <div class="spec">
+                                <strong>Aplicación:</strong> Movimiento de manos del muñeco
+                            </div>
+                        </div>
+                        <button class="btn btn-outline" onclick="showMechanismDetail(1)">
+                            Ver Detalles
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Mechanism 2 -->
+                <div class="mechanism-card" data-mechanism="2">
+                    <div class="mechanism-visual">
+                        <div class="rack-pinion-system">
+                            <div class="pinion rotating-gear"></div>
+                            <div class="rack sliding-rack"></div>
+                            <div class="gear-teeth"></div>
+                        </div>
+                    </div>
+                    <div class="mechanism-info">
+                        <h3>Sistema Piñón-Cremallera</h3>
+                        <p>Convierte movimiento rotativo en movimiento lineal mediante engranajes, proporcionando transmisión precisa y eficiente.</p>
+                        <div class="mechanism-specs">
+                            <div class="spec">
+                                <strong>Eficiencia:</strong> Alta (>90%)
+                            </div>
+                            <div class="spec">
+                                <strong>Movimiento:</strong> Lineal alternativo
+                            </div>
+                            <div class="spec">
+                                <strong>Aplicación:</strong> Desplazamiento lineal del brazo
+                            </div>
+                        </div>
+                        <button class="btn btn-outline" onclick="showMechanismDetail(2)">
+                            Ver Detalles
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Mechanism 3 -->
+                <div class="mechanism-card" data-mechanism="3">
+                    <div class="mechanism-visual">
+                        <div class="lever-system-2">
+                            <div class="fulcrum-2"></div>
+                            <div class="lever-arm-2 amplified-lever"></div>
+                            <div class="load-point"></div>
+                            <div class="effort-point"></div>
+                        </div>
+                    </div>
+                    <div class="mechanism-info">
+                        <h3>Palanca de Segundo Grado</h3>
+                        <p>La resistencia se encuentra entre el fulcro y la fuerza aplicada, proporcionando amplificación de fuerza y movimiento amplio.</p>
+                        <div class="mechanism-specs">
+                            <div class="spec">
+                                <strong>Ventaja Mecánica:</strong> Siempre > 1
+                            </div>
+                            <div class="spec">
+                                <strong>Movimiento:</strong> Angular amplificado
+                            </div>
+                            <div class="spec">
+                                <strong>Aplicación:</strong> Movimiento dramático del brazo
+                            </div>
+                        </div>
+                        <button class="btn btn-outline" onclick="showMechanismDetail(3)">
+                            Ver Detalles
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="equipo" class="team-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Equipo de Desarrollo</h2>
+                <p>Estudiantes del Colegio República de Colombia</p>
+            </div>
+            
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>Laura Vargas</h3>
+                    <p class="member-role">Diseño Mecánico</p>
+                    <p class="member-description">Especializada en el diseño y cálculo de los sistemas de levas y mecanismos de transmisión.</p>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>Natalia García</h3>
+                    <p class="member-role">Automatización</p>
+                    <p class="member-description">Responsable del sistema de control eléctrico y automatización del proyecto.</p>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>Suescun Rodríguez</h3>
+                    <p class="member-role">Construcción</p>
+                    <p class="member-description">Encargado de la fabricación y ensamble de los componentes mecánicos.</p>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-avatar">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>Luis Rocha</h3>
+                    <p class="member-role">Documentación</p>
+                    <p class="member-description">Responsable de la documentación técnica y análisis de resultados.</p>
+                </div>
+            </div>
+        </div>
+    </section> 
+   <!-- Results Section -->
+    <section id="resultados" class="results-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Resultados y Análisis</h2>
+                <p>Evaluación del desempeño y logros alcanzados</p>
+            </div>
+            
+            <div class="results-content">
+                <div class="results-charts">
+                    <div class="chart-container">
+                        <h4>Eficiencia por Mecanismo</h4>
+                        <canvas id="efficiencyChart" width="400" height="300"></canvas>
+                    </div>
+                    <div class="chart-container">
+                        <h4>Amplitud de Movimiento</h4>
+                        <canvas id="amplitudeChart" width="400" height="300"></canvas>
+                    </div>
+                </div>
+                
+                <div class="achievements">
+                    <h3>Logros Principales</h3>
+                    <div class="achievement-list">
+                        <div class="achievement-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Implementación exitosa de tres mecanismos diferentes</span>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Sincronización perfecta entre todos los subsistemas</span>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Funcionamiento continuo y estable del sistema</span>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Construcción robusta y duradera</span>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Cumplimiento del 100% de objetivos planteados</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="technical-specs">
+                <h3>Especificaciones Técnicas</h3>
+                <div class="specs-grid">
+                    <div class="spec-card">
+                        <h4>Sistema de Control</h4>
+                        <ul>
+                            <li>Motor eléctrico de corriente continua</li>
+                            <li>Interruptor de encendido/apagado</li>
+                            <li>Velocidad constante de 60 RPM</li>
+                            <li>Consumo energético optimizado</li>
+                        </ul>
+                    </div>
+                    <div class="spec-card">
+                        <h4>Transmisión Principal</h4>
+                        <ul>
+                            <li>Eje de levas de acero inoxidable</li>
+                            <li>Cojinetes de baja fricción</li>
+                            <li>Acoplamientos flexibles</li>
+                            <li>Soporte estructural reforzado</li>
+                        </ul>
+                    </div>
+                    <div class="spec-card">
+                        <h4>Mecanismos</h4>
+                        <ul>
+                            <li>Palancas con fulcros ajustables</li>
+                            <li>Piñón de 20 dientes módulo 1</li>
+                            <li>Cremallera de 100mm de carrera</li>
+                            <li>Materiales de alta durabilidad</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Proyecto</h4>
+                    <p>Sistema de Eje de Levas Automatizado con Banda de Tres Muñecos</p>
+                    <p>Desarrollado en 2025</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Institución</h4>
+                    <p>Colegio República de Colombia</p>
+                    <p>Colombia</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p><i class="fas fa-envelope"></i> info@republicacolombia.edu.co</p>
+                    <p><i class="fas fa-phone"></i> +57 (1) 234-5678</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Colegio República de Colombia. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mechanism Detail Modal -->
+    <div id="mechanismModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
